@@ -1,0 +1,4 @@
+requests==2.33.1
+psutil==6.1.0
+croniter==3.0.4
+python-decouple==3.8

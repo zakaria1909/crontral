@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-space-grotesk: 'Space Grotesk', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-jetbrains-mono: 'JetBrains Mono', monospace;
+
+  /* Dark theme (default) — "control room" aesthetic */
+  --color-base: 11 15 20;      /* #0B0F14 */
+  --color-panel: 18 24 31;     /* #12181F */
+  --color-panel2: 23 31 40;    /* #171F28 */
+  --color-border: 35 44 54;    /* #232C36 */
+  --color-ink: 231 236 242;    /* #E7ECF2 */
+  --color-muted: 138 150 163;  /* #8A96A3 */
+}
+
+[data-theme='light'] {
+  --color-base: 247 248 250;   /* #F7F8FA */
+  --color-panel: 255 255 255;  /* #FFFFFF */
+  --color-panel2: 238 241 244; /* #EEF1F4 */
+  --color-border: 220 225 231; /* #DCE1E7 */
+  --color-ink: 26 32 39;       /* #1A2027 */
+  --color-muted: 91 102 114;   /* #5B6672 */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: rgb(var(--color-base));
+  color: rgb(var(--color-ink));
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body {
+  font-family: var(--font-inter);
+}
+
+::selection {
+  background: #3FD6C5;
+  color: #0B0F14;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* visible keyboard focus, not removed */
+:focus-visible {
+  outline: 2px solid #3FD6C5;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

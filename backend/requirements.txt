@@ -1,0 +1,30 @@
+Django==6.0.7
+djangorestframework==3.17.1
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+django-filter==26.1
+psycopg2-binary==2.9.12
+python-decouple==3.8
+
+# untuk Google OAuth login/register (verifikasi id_token)
+google-auth==2.56.2
+requests==2.33.1
+
+# untuk kirim email verifikasi (opsional, bisa pakai django.core.mail biasa)
+# celery + redis kalau nanti mau jalankan job async / scheduler terpisah dari request-response
+celery==5.4.0
+redis==5.1.1
+# django-celery-beat belum dipasang: versi terbaru (2.7.0) belum support Django 6.x.
+# Tambahkan lagi nanti saat implementasi scheduler, cek kompatibilitas versi Django dulu.
+
+# AI anomaly detection
+scikit-learn==1.8.0
+pandas==3.0.2
+numpy==2.4.4
+joblib==1.5.3
+
+# export log ke PDF
+fpdf2==2.8.7
+
+# hitung jadwal eksekusi berikutnya untuk halaman Scheduler
+croniter==3.0.4
